@@ -1,0 +1,256 @@
+/* Base: page-wide rules, buttons, header and footer. Colors, type and spacing come from theme.json. */
+
+html {
+	scroll-padding-top: 6rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		scroll-behavior: smooth;
+	}
+}
+
+body {
+	-webkit-font-smoothing: antialiased;
+	overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+	text-wrap: balance;
+}
+
+/* A clearly visible focus ring. The inner line keeps it visible on every background. */
+:where(a, button, input, select, textarea, summary):focus-visible,
+.wp-element-button:focus-visible {
+	outline: 3px solid var(--wp--preset--color--ink);
+	outline-offset: 3px;
+	box-shadow: 0 0 0 3px var(--wp--preset--color--paper);
+}
+
+.has-ink-background-color :where(a, button):focus-visible {
+	outline-color: var(--wp--preset--color--action);
+	box-shadow: none;
+}
+
+/* Buttons */
+.wp-block-button__link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 3rem;
+	box-sizing: border-box;
+	transition: background-color 0.15s ease;
+}
+
+.wp-block-button:not(.is-style-wrenhollow-text-link) .wp-block-button__link:hover {
+	background-color: #e39f22;
+}
+
+.wp-block-button.is-style-wrenhollow-text-link .wp-block-button__link {
+	background: none;
+	color: inherit;
+	padding-inline: 0;
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.3em;
+}
+
+.wp-block-button.is-style-wrenhollow-text-link .wp-block-button__link:hover {
+	text-decoration-thickness: 3px;
+}
+
+/* Header */
+.wh-header {
+	padding-block: 0.625rem;
+	border-bottom: 1px solid var(--wp--custom--line);
+}
+
+.wh-header__row {
+	gap: 0.75rem;
+	min-height: 3.25rem;
+}
+
+.wh-brand {
+	gap: 0.625rem;
+}
+
+.wh-brand .wp-block-image {
+	flex: none;
+	margin: 0;
+}
+
+.wh-brand .wp-block-image img {
+	display: block;
+}
+
+.wh-brand .wp-block-site-title {
+	font-size: 1.125rem;
+	max-width: 9.5rem;
+}
+
+.wh-brand .wp-block-site-title a {
+	display: flex;
+	align-items: center;
+	min-height: 2.75rem;
+	text-decoration: none;
+}
+
+.wh-header__actions {
+	flex: none;
+	gap: 0.75rem;
+}
+
+.wh-nav .wp-block-navigation-item__content {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 2.75rem;
+	min-height: 2.75rem;
+	text-decoration: none;
+}
+
+.wh-nav .wp-block-navigation-item__content:hover {
+	text-decoration: underline;
+	text-underline-offset: 0.3em;
+}
+
+.wh-nav .wp-block-navigation__responsive-container-open,
+.wh-nav .wp-block-navigation__responsive-container-close {
+	width: 2.75rem;
+	height: 2.75rem;
+	align-items: center;
+	justify-content: center;
+}
+
+.wh-nav .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content {
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: 1.75rem;
+	min-height: 3.5rem;
+}
+
+.wh-nav .wp-block-navigation__responsive-container.is-menu-open {
+	padding: 1.25rem;
+}
+
+.wh-nav .wp-block-navigation__responsive-container.is-menu-open {
+	--navigation-layout-justification-setting: flex-start;
+}
+
+.wh-nav .is-menu-open .wp-block-navigation__responsive-container-content {
+	align-items: flex-start;
+	padding-top: 4rem;
+}
+
+.wh-nav .is-menu-open .wp-block-navigation__container {
+	align-items: flex-start;
+}
+
+/* Below 1100px the menu does not fit in one line, so it stays behind the menu button. */
+@media (max-width: 1099px) {
+	.wh-header__row > .wh-nav {
+		order: 3;
+		margin-left: 0;
+	}
+
+	.wh-nav .wp-block-navigation__responsive-container-open {
+		display: flex;
+	}
+
+	.wh-nav .wp-block-navigation__responsive-container:not(.is-menu-open) {
+		display: none;
+	}
+
+	.wh-header__actions {
+		margin-left: auto;
+	}
+}
+
+/* On phones the number turns into a call button. */
+@media (max-width: 767px) {
+	.wp-block-buttons > .wp-block-button.wh-header__cta {
+		display: none;
+	}
+
+	.wp-block-button.wh-call .wp-block-button__link {
+		min-height: 2.75rem;
+		padding: 0.5rem 1rem;
+		border: 1.5px solid currentcolor;
+		border-radius: 2rem;
+		font-size: 0;
+		text-decoration: none;
+	}
+
+	.wh-call .wp-block-button__link::before {
+		content: "Call";
+		font-size: 1rem;
+	}
+}
+
+@media (min-width: 768px) {
+	header.wp-block-template-part {
+		position: sticky;
+		top: var(--wp-admin--admin-bar--height, 0);
+		z-index: 10;
+	}
+
+	.wh-brand .wp-block-site-title {
+		font-size: 1.25rem;
+	}
+
+	.wh-call .wp-block-button__link {
+		font-family: var(--wp--preset--font-family--heading);
+		font-weight: 600;
+		white-space: nowrap;
+	}
+}
+
+/* Footer */
+footer.wp-block-template-part {
+	margin-block-start: 0;
+}
+
+.wh-footer {
+	padding-block: var(--wp--preset--spacing--60) var(--wp--preset--spacing--50);
+}
+
+.wh-footer__row {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+	gap: var(--wp--preset--spacing--50);
+}
+
+.wh-footer h2 {
+	font-family: var(--wp--preset--font-family--body);
+	font-weight: 700;
+	letter-spacing: 0;
+	margin-bottom: 0.5rem;
+}
+
+.wh-footer p {
+	margin-block: 0;
+}
+
+.wh-footer .wp-block-site-title {
+	margin-bottom: 0.5rem;
+}
+
+.wh-footer a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.75rem;
+	text-underline-offset: 0.25em;
+}
+
+.wh-footer__links {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.wh-footer .wh-footer__note {
+	margin-top: var(--wp--preset--spacing--50);
+	padding-top: var(--wp--preset--spacing--40);
+	border-top: 1px solid rgba(250, 247, 242, 0.25);
+}

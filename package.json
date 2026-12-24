@@ -1,0 +1,25 @@
+{
+  "name": "wrenhollow-dental",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Concept project: a WordPress block theme and appointment plugin for a fictional dental clinic.",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/site.mjs",
+    "reset": "node scripts/site.mjs --reset",
+    "test": "playwright test",
+    "test:site": "node tests/site.mjs",
+    "build": "node scripts/build.mjs",
+    "test:zips": "node scripts/check-zips.mjs",
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.1",
+    "@fontsource-variable/literata": "5.3.1",
+    "@playwright/test": "1.66.1",
+    "@wp-playground/cli": "3.1.72",
+    "lighthouse": "13.9.1"
+  }
+}

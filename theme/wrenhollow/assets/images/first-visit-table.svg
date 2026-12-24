@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420">
+  <!-- Table top -->
+  <path d="M20 318h520v22H20z" fill="#12363B"/>
+  <path d="M70 340l-14 80M490 340l14 80" stroke="#12363B" stroke-width="14"/>
+  <!-- Lamp with warm light -->
+  <path d="M392 122L300 318h240L468 122z" fill="#FAF7F2" opacity=".6"/>
+  <path d="M430 60V20" stroke="#12363B" stroke-width="5"/>
+  <path d="M430 0v24" stroke="#12363B" stroke-width="5"/>
+  <path d="M384 122c0-36 18-64 46-64s46 28 46 64z" fill="#1F4E54"/>
+  <!-- Notepad with questions -->
+  <g transform="rotate(-6 150 230)">
+    <path d="M80 140h150v176H80z" fill="#FAF7F2"/>
+    <path d="M80 140h150v24H80z" fill="#B4674A"/>
+    <path d="M100 192h96M100 218h70M100 244h76M100 270h62" stroke="#5C8A86" stroke-width="6" stroke-linecap="round"/>
+    <path d="M194 236c0-9 6-14 13-14s13 5 13 12c0 9-12 9-12 19" fill="none" stroke="#12363B" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="208" cy="264" r="3.6" fill="#12363B"/>
+  </g>
+  <!-- Pencil -->
+  <path d="M226 306l54-76 11 8-54 76-15 6z" fill="#DDBBA6"/>
+  <path d="M280 230l7-9 11 8-7 9z" fill="#12363B"/>
+  <path d="M222 320l4-14 11 8z" fill="#12363B"/>
+  <!-- The bell -->
+  <path d="M352 306c0-44 32-76 74-76s74 32 74 76z" fill="#2F6A6E"/>
+  <path d="M372 294c2-28 20-46 42-50" fill="none" stroke="#8FB0A9" stroke-width="6" stroke-linecap="round"/>
+  <path d="M340 304h172v14H340z" fill="#1F4E54"/>
+  <path d="M419 214h14v18h-14z" fill="#12363B"/>
+  <rect x="408" y="204" width="36" height="13" rx="6.5" fill="#12363B"/>
+  <path d="M344 226l-16-12M364 204l-10-18M508 226l16-12M488 204l10-18" stroke="#12363B" stroke-width="5" stroke-linecap="round"/>
+</svg>

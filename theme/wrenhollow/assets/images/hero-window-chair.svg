@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 620" width="680" height="620">
+  <!-- The morning light brightens once. It stays still for people who prefer less motion. -->
+  <style>@media (prefers-reduced-motion:no-preference){.light{animation:rise 2.4s ease-out}@keyframes rise{from{opacity:.12}}}</style>
+  <g class="light" fill="#FAF7F2" opacity=".42">
+    <path d="M392 96l104-30v128l-104 30zM508 63l104-30v128l-104 30zM392 238l104-30v128l-104 30zM508 205l104-30v128l-104 30z"/>
+  </g>
+  <!-- Window -->
+  <path d="M60 380V170a130 130 0 0 1 260 0v210z" fill="#FAF7F2"/>
+  <path d="M76 364V170a114 114 0 0 1 228 0v194z" fill="#F7E6CB"/>
+  <circle cx="236" cy="150" r="30" fill="#FAF7F2"/>
+  <path d="M76 292c42-30 78-34 116-14 36 18 74 14 112-14v100H76z" fill="#8FB0A9"/>
+  <path d="M76 330c50-22 96-18 132-4 34 12 64 10 96-4v42H76z" fill="#5C8A86"/>
+  <path d="M184 56h12v308h-12zM76 196h228v12H76z" fill="#FAF7F2"/>
+  <path d="M44 380h292v18a4 4 0 0 1-4 4H48a4 4 0 0 1-4-4z" fill="#FAF7F2"/>
+  <path d="M52 402h276v7H52z" fill="#C49A81"/>
+  <!-- Plant -->
+  <g fill="none" stroke="#1F4E54" stroke-width="5" stroke-linecap="round">
+    <path d="M104 538c0-50-4-84-26-112M106 538c2-56 8-92 34-124M105 538c0-60 0-96-2-142"/>
+  </g>
+  <g fill="#1F4E54">
+    <path d="M80 430c-32-2-48-20-52-46 30 0 50 16 52 46zM136 420c-2-30 12-50 40-58 4 30-10 52-40 58zM103 404c-20-20-22-46-2-70 22 22 22 48 2 70z"/>
+  </g>
+  <g fill="#2F6A6E">
+    <path d="M92 474c-28 8-48-2-60-24 28-10 50 0 60 24zM116 470c8-26 28-38 56-34-6 28-26 40-56 34z"/>
+  </g>
+  <path d="M66 530h80l-10 82a9 9 0 0 1-9 8H85a9 9 0 0 1-9-8z" fill="#FAF7F2"/>
+  <path d="M60 522h92v18H60z" fill="#F1E2D7"/>
+  <!-- Side table with a cup and a book -->
+  <path d="M196 470h122v12H196z" fill="#12363B"/>
+  <path d="M214 482l-10 138M300 482l10 138" stroke="#12363B" stroke-width="8" fill="none"/>
+  <path d="M206 456h58v14h-58z" fill="#B4674A"/>
+  <path d="M212 444h50v12h-50z" fill="#F1E2D7"/>
+  <path d="M272 438h32v18a14 14 0 0 1-14 14h-4a14 14 0 0 1-14-14z" fill="#FAF7F2"/>
+  <path d="M304 443h5a8 8 0 0 1 0 16h-6" fill="none" stroke="#FAF7F2" stroke-width="5"/>
+  <path d="M282 428c-5-8 5-12 0-21M294 428c-5-8 5-12 0-21" fill="none" stroke="#FAF7F2" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <!-- Armchair -->
+  <path d="M386 584l-10 36M604 584l10 36" stroke="#B4674A" stroke-width="13" stroke-linecap="butt"/>
+  <path d="M388 520V330c0-44 32-72 74-72h66c42 0 74 28 74 72v190z" fill="#1F4E54"/>
+  <path d="M412 500V336c0-32 22-54 54-54h58c32 0 54 22 54 54v164z" fill="#2F6A6E"/>
+  <path d="M495 284v170" stroke="#1F4E54" stroke-width="3" opacity=".5"/>
+  <path d="M404 470h182c12 0 20 8 20 20v50H384v-50c0-12 8-20 20-20z" fill="#3D7E80"/>
+  <path d="M348 440c0-20 14-34 34-34s34 14 34 34v96h158v-96c0-20 14-34 34-34s34 14 34 34v132a16 16 0 0 1-16 16H364a16 16 0 0 1-16-16z" fill="#1F4E54"/>
+  <path d="M416 536h158v10H416z" fill="#12363B" opacity=".45"/>
+  <!-- Cushion and blanket -->
+  <path d="M444 398c26-8 52-8 80 0 7 24 7 48 0 74-28 6-54 6-80 0-7-26-7-50 0-74z" fill="#F1E2D7"/>
+  <path d="M456 418h56M456 434h56M456 450h56" stroke="#C49A81" stroke-width="3" stroke-linecap="round"/>
+  <path d="M574 440c0-20 14-36 34-36s36 16 36 36v78h-70z" fill="#FAF7F2"/>
+  <path d="M574 494h70v8h-70zM574 478h70v5h-70z" fill="#B4674A"/>
+  <path d="M579 518v11M589 518v11M599 518v11M609 518v11M619 518v11M629 518v11M639 518v11" stroke="#FAF7F2" stroke-width="3"/>
+</svg>

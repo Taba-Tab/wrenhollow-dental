@@ -1,0 +1,51 @@
+{
+  "url": "http://127.0.0.1:9400/",
+  "runs": 3,
+  "all": [
+    {
+      "performance": 97,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    }
+  ],
+  "median": {
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "metrics": {
+      "first-contentful-paint": "1.5 s",
+      "largest-contentful-paint": "1.5 s",
+      "total-blocking-time": "0 ms",
+      "cumulative-layout-shift": "0",
+      "server-response-time": "Root document took 1,680 ms"
+    },
+    "failed": [
+      "speed-index 3.5 s",
+      "server-response-time Root document took 1,680 ms",
+      "unused-css-rules Est savings of 19 KiB",
+      "document-latency-insight Est savings of 60 KiB",
+      "network-dependency-tree-insight",
+      "render-blocking-insight Est savings of 340 ms"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wrenhollow/appointment-form",
+	"version": "1.0.0",
+	"title": "Appointment request form",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Lets visitors ask for an appointment. Requests appear under Appointments.",
+	"keywords": [ "form", "booking", "contact" ],
+	"textdomain": "wrenhollow-appointments",
+	"attributes": {
+		"medicalNotice": {
+			"type": "string",
+			"default": "Please do not send medical details here. We will talk about them in person."
+		},
+		"buttonLabel": {
+			"type": "string",
+			"default": "Send my request"
+		},
+		"successTitle": {
+			"type": "string",
+			"default": "Thank you, your request has arrived."
+		},
+		"successText": {
+			"type": "string",
+			"default": "We will call you on the next working day to agree on a time. Nothing is booked until we have spoken."
+		}
+	},
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"editorScript": "file:./editor.js",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}
